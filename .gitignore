@@ -1,0 +1,62 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# production
+/build
+/dist
+
+# testing
+/coverage
+
+# misc
+.DS_Store
+*.pem
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# local env files (never commit secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# editor settings
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# cache folders
+.cache/
+.parcel-cache/
+.next/
+out/
+
+# storybook
+.storybook-out/
+storybook-static/
+
+# lock files (decide with team if you want to keep or ignore)
+/package-lock.json
+/yarn.lock
+/pnpm-lock.yaml
+
+# typescript
+*.tsbuildinfo
+*.d.ts.map
+
+# optional: coverage reports
+/lcov-report
